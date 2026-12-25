@@ -1,17 +1,17 @@
 [component]
 name = "SigmaOS-nvidia-settings"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 license = "GPL-3.0-or-later"
 description = "SigmaOS GPU driver configuration, PRIME offload & power/thermal profile manager"
 upstream = []
 
 [contract]
-provides = ["nvidia-settings","gpu-config" "prime-profile"]
-depends_on = ["SigmaOS-system76-power","SigmaOS-dkms"]
+provides = ["nvidia-settings", "gpu-config", "prime-profile"]
+depends_on = ["SigmaOS-system76-power", "SigmaOS-dkms"]
 
 [maturity]
-status = "Scaffold"
-test_evidence = "Compiles and passes AAA unit tests"
-next_milestone = "Hardware and runtime integration"
+status = "Implemented"
+test_evidence = "cargo test --offline (3 AAA integration tests: DRM/hwmon sysfs telemetry parsing, dry-run/apply PRIME + PowerMizer profile persistence, fan/traversal validation)"
+next_milestone = "Integrate PRIME offload env generation with SigmaOS-system76-power"

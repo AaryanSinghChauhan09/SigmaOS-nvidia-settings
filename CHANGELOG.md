@@ -1,5 +1,6 @@
-# Changelog
+# Changelog — SigmaOS-nvidia-settings
 
-## Unreleased
+## Unreleased (Rolling)
 
-- Initial component scaffold and rolling-release maintenance.
+- Implemented `sigmaos_nvidia_settings_lib` and `sigmaos-nvidia-settings` CLI for DRM/hwmon telemetry reading and `--dry-run`/`--apply`/`--json` PRIME + PowerMizer profile management.
+- Added 3 deterministic AAA integration tests in `tests/integration_test.rs`.
