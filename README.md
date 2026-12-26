@@ -14,3 +14,13 @@ cargo fmt --check
 cargo clippy --offline --all-targets -- -D warnings
 cargo test --offline
 ```
+
+## See Also
+
+- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
+- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
+- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+
+## Depends on
+
+- [SigmaOS-system76-power](https://github.com/AaryanSinghChauhan09/SigmaOS-system76-power) — declared dependency
