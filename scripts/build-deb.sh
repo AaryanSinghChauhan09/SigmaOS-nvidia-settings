@@ -75,7 +75,8 @@ Section: utils
 Priority: optional
 Depends: libc6
 Description: GPU driver and PRIME offload profile manager
- sigmaos-nvidia-settings configures NVIDIA driver settings and PRIME render offload profiles for SigmaOS hybrid-graphics systems.
+ sigmaos-nvidia-settings configures NVIDIA driver settings and
+ PRIME render offload profiles for SigmaOS hybrid-graphics systems.
 CTL
 
 
