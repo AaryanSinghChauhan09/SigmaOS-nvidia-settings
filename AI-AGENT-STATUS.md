@@ -8,18 +8,18 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-nvidia-settings
 - **Description:** SigmaOS GPU driver configuration, PRIME offload & power/thermal profile manager
-- **Implementation:** Rust — 3 source file(s), ~423 LOC
+- **Implementation:** Rust — 3 source file(s), ~423 LOC + 2 shell script(s), ~182 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** chore: scaffold SigmaOS-nvidia-settings component (2026-12-25)
-- **Working tree:** 12 uncommitted change(s)
+- **Last commit:** docs(wiki): add _Sidebar.md navigation generated from wiki pages (2027-01-01)
+- **Working tree:** clean
 
 ## Connection status
 
 - **Origin:** https://github.com/AaryanSinghChauhan09/SigmaOS-nvidia-settings.git
 - **Unpushed commits:** 0
-- **Registry:** NOT in COMPONENTS.toml
-- **Interconnect:** **MISSING** `tools-sigmaos.sh`
+- **Registry:** declared in COMPONENTS.toml
+- **Interconnect:** `tools-sigmaos.sh` present
 - **Provides:** nvidia-settings, gpu-config, prime-profile
 - **Depends on:** SigmaOS-system76-power, SigmaOS-dkms
 
