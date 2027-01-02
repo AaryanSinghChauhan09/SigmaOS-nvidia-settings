@@ -1,0 +1,1 @@
+**SigmaOS-nvidia-settings** · [Repository](https://github.com/AaryanSinghChauhan09/SigmaOS-nvidia-settings) · [Issues](https://github.com/AaryanSinghChauhan09/SigmaOS-nvidia-settings/issues) · [SigmaOS Wiki](https://github.com/AaryanSinghChauhan09/SigmaOS/wiki)
